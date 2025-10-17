@@ -1,0 +1,6 @@
+Changes 
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+X|Remove off days (Wed, Fri, Sat, Sun)
+X|Center Header and Calendar 
+X|Add colors 
+X|Add Favicon 
